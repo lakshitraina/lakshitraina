@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Android apps + full-stack projects  <br>🤝 I’m looking to collaborate on mobile apps, UI-heavy builds & innovative tech ideas  <br>🧠 I’m looking for help with scaling Android apps & backend system design  <br>🌱 I’m currently learning cybersecurity, network security, and secure coding  <br>💬 Ask me about Android development, UI/UX, Firebase, React, or video editing  <br>⚡ Fun fact: I love mixing tech + creativity — apps, UI, editing, all of it<br>
+🔭 I’m currently working on Android apps + full-stack projects  <br>🤝 I’m looking to collaborate on mobile apps, UI-heavy builds & innovative tech ideas  <br>🧠 I’m looking for help with scaling Android apps & backend system design  <br>🌱 I’m currently learning cybersecurity, network security, and secure coding  <br>💬 Ask me about Android development, UI/UX, Firebase, React, or video editing  <br>⚡ Fun fact: I love mixing tech + creativity apps, UI, editing, all of it<br>
 
 
 ## 🌐 Socials:
